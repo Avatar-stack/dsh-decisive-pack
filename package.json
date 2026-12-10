@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-decisive-pack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Strict ask_user_question GBNF schema fix + lightweight decisive execution persona preset",
+  "exports": {
+    ".": "./index.js",
+    "./ask-user-strict": "./ask-user-strict.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "ask-user-strict.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "PRICING.md",
+    "pricing.html"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

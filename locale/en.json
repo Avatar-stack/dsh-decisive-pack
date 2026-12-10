@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Decisive Persona & Strict Ask-User Pack",
+    "description": "Prevents blank ask_user_question option cards under llama.cpp GBNF decoding and adds a lightweight decisive execution preset."
+  }
+}

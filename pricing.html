@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dsh-decisive-pack · 定价</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --card: #1a1d27;
+    --card-hover: #202432;
+    --text: #e8eaf0;
+    --muted: #9aa0b0;
+    --accent: #4f7cff;
+    --accent-soft: rgba(79, 124, 255, 0.12);
+    --green: #34d399;
+    --border: #2a2e3d;
+    --radius: 16px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px 64px;
+  }
+  .hero { text-align: center; max-width: 640px; margin-bottom: 40px; }
+  .hero h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.5px; }
+  .hero h1 .pack { color: var(--accent); }
+  .hero p { color: var(--muted); margin-top: 12px; font-size: 15px; line-height: 1.7; }
+  .badges { display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap; }
+  .badge {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid rgba(79,124,255,.3);
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 12.5px;
+  }
+  .tiers { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; max-width: 860px; width: 100%; }
+  .tier {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    flex: 1 1 340px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: background .15s;
+  }
+  .tier:hover { background: var(--card-hover); }
+  .tier.pro { border-color: rgba(79,124,255,.5); }
+  .ribbon {
+    position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: #fff;
+    font-size: 12px; padding: 4px 16px; border-radius: 999px; white-space: nowrap;
+  }
+  .tier h2 { font-size: 19px; margin-bottom: 6px; }
+  .tier .sub { color: var(--muted); font-size: 13px; margin-bottom: 20px; line-height: 1.6; }
+  .price { display: flex; align-items: baseline; gap: 10px; margin-bottom: 22px; }
+  .price .now { font-size: 40px; font-weight: 700; }
+  .price .was { color: var(--muted); font-size: 16px; text-decoration: line-through; }
+  .price .unit { color: var(--muted); font-size: 13px; }
+  ul.features { list-style: none; flex: 1; margin-bottom: 24px; }
+  ul.features li {
+    padding: 7px 0 7px 26px;
+    position: relative;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--text);
+  }
+  ul.features li::before {
+    content: "✓";
+    position: absolute; left: 2px;
+    color: var(--green);
+    font-weight: 700;
+  }
+  ul.features li.dim { color: var(--muted); }
+  ul.features li.dim::before { content: "·"; color: var(--muted); }
+  .cta {
+    display: block; text-align: center;
+    padding: 13px; border-radius: 10px;
+    font-size: 15px; font-weight: 600;
+    text-decoration: none;
+  }
+  .cta.free { background: var(--accent); color: #fff; }
+  .cta.soon {
+    background: transparent; color: var(--accent);
+    border: 1.5px solid var(--accent);
+    cursor: default;
+  }
+  .foot { margin-top: 40px; color: var(--muted); font-size: 12.5px; text-align: center; line-height: 1.8; max-width: 640px; }
+  .foot code { background: var(--card); padding: 2px 8px; border-radius: 6px; font-size: 12px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1><span class="pack">dsh-decisive-pack</span> · 果断执行增强包</h1>
+  <p>给 DeepSeek Harness 装上两样东西：一个不再空白选项的提问卡片（修复 llama.cpp 本地模型下的 GBNF 解码 bug），和一个「先干活、少客套」的果断执行人格。提示词极短，不挤占你的上下文。</p>
+  <div class="badges">
+    <span class="badge">DSH DAU 154 万生态</span>
+    <span class="badge">60% 用户装过插件</span>
+    <span class="badge">7.5 kB 极轻</span>
+    <span class="badge">中/英双语</span>
+  </div>
+</div>
+
+<div class="tiers">
+
+  <div class="tier">
+    <h2>Free · 完整版</h2>
+    <div class="sub">decisive-pack 全部内容，现在就能装。</div>
+    <div class="price"><span class="now">¥0</span><span class="unit">永久免费</span></div>
+    <ul class="features">
+      <li>严格 GBNF Schema 提问工具——修复选项卡片空白</li>
+      <li>「果断执行」人格预设——先结论后依据、无客套铺垫</li>
+      <li>计划模式规则升级——探索优先、批准语义收紧</li>
+      <li>中/英双语插件面板显示名与描述</li>
+      <li>purge_status 一键查看 74 patch 清洗进度</li>
+    </ul>
+    <a class="cta free" href="#install">立即安装</a>
+  </div>
+
+  <div class="tier pro">
+    <div class="ribbon">即将上线 · 早鸟价</div>
+    <h2>Pro · 研究员一键包</h2>
+    <div class="sub">Free 全部内容 + 科研常用 skill 组合的精选预装配置。</div>
+    <div class="price"><span class="now">¥29</span><span class="was">¥49</span><span class="unit">早鸟价</span></div>
+    <ul class="features">
+      <li>文献检索 / 数据分析 / 图表绘制 / 论文写作四件套精选配置</li>
+      <li>开箱即用的研究工作流预设</li>
+      <li class="dim">上线时间：Free 档安装量 ≥30 即启动（第 8-14 天判定）</li>
+    </ul>
+    <span class="cta soon">候补中 · 装 Free 档占位</span>
+  </div>
+
+</div>
+
+<div class="foot" id="install">
+  安装：<code>npm pack</code> 生成 tgz 后在 Plugins → Add plugin 选择，或让 agent 执行 <code>plugin_manager install_bundle</code>。<br>
+  定价依据：小红书 AI Skill ¥68.8 × 2156 份案例验证付费逻辑；DSH 生态分发充足，宁低勿高换安装量。真值见 PRICING.md。
+</div>
+
+</body>
+</html>
